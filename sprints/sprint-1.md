@@ -17,7 +17,7 @@
 - PB03: Criação de turmas, edição de turnos e validação de duplicados (Escola.java e TestePB03.java).
 - Pendências: Nenhuma história ficou pendente; todos os testes unitários foram executados e aprovados antes dos respetivos merges na develop.
 
-## sRetrospectiva da Sprint (Sprint Retrospective)
+## Retrospectiva da Sprint (Sprint Retrospective)
 
 - O que correu bem:
 - Separação organizada do código por branches (feature/PB01-..., feature/PB02-..., feature/PB03-...) e validação obrigatória com testes unitários antes de cada Pull Request.
