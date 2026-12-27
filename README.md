@@ -64,7 +64,9 @@ src/frontend/
     └── views/          Ecrãs: login, painel, turmas, alunos, ocorrências,
                         medidas e histórico
 
-Repositório: <https://github.com/APMuinga/trabalho-de-engenaria-de-software>
+Repositório: <https://github.com/marinelaneves6/Caderneta-Digital>
+
+Outras pastas do repositório: `tests/` (testes automáticos), `sprints/` (registo das sprints), `sprint1-historias/` (protótipo inicial em Java das histórias PB02 e PB03 da Sprint 1, mantido como registo histórico).
 
 ## Manual de utilizador
 
