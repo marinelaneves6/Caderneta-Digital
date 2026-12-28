@@ -67,7 +67,18 @@ src/frontend/
 
 Repositório: <https://github.com/marinelaneves6/Caderneta-Digital>
 
-Outras pastas do repositório: `tests/` (testes automáticos), `sprints/` (registo das sprints), `sprint1-historias/` (protótipo inicial em Java das histórias PB02 e PB03 da Sprint 1, mantido como registo histórico).
+Outras pastas do repositório: `tests/` (testes automáticos), `sprints/` (registo das sprints), `sprint1-historias/` (aplicação em consola em Java: base comum da issue #21 e histórias PB02 e PB03 da Sprint 1 — ver [sprint1-historias/README.md](sprint1-historias/README.md)).
+
+## Como executar (aplicação Java)
+
+A pasta `sprint1-historias/` contém a aplicação em consola em Java: a base dos módulos (menu que descobre as páginas automaticamente, validações comuns e gravação em CSV por história) e as histórias PB02 e PB03. A partir dessa pasta:
+
+```bash
+./compilar.sh
+java -cp modulos Main
+```
+
+Instruções completas (testes e como acrescentar uma página nova): [sprint1-historias/README.md](sprint1-historias/README.md).
 
 ## Manual de utilizador
 
