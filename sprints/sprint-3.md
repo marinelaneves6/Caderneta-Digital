@@ -19,11 +19,11 @@ Itens escolhidos para o Sprint Backlog. Cada item corresponde a uma issue no Git
 | # | Item | Responsável | Critérios de aceitação (resumo) |
 | --- | --- | --- | --- |
 | — | Estrutura de dados de ocorrências e relação com vários alunos; operações de criar, atualizar, consultar e eliminar | Membro 4 | Ocorrência guarda assunto, tipo, gravidade, estado, data, hora, local, descrição, testemunhas, intervenientes e lista de alunos; eliminar remove também as medidas associadas |
-| — | Lista de ocorrências com pesquisa e filtros por estado, gravidade e tipo | Membro 3 | Filtros combinam-se; mensagem clara quando não há resultados; ordenação da mais recente para a mais antiga |
-| — | Formulário de nova ocorrência com validação acessível | Membro 3 | Campos obrigatórios validados (assunto, tipo, gravidade, estado, data não futura, hora, local, descrição com mínimo 10 caracteres); resumo de erros focado com ligação a cada campo |
-| — | Seção «Alunos envolvidos»: associação de vários alunos à mesma ocorrência | Membro 4 | Seleção múltipla com filtro por turma e por nome; contador de alunos selecionados; exige pelo menos um aluno |
-| — | Página de detalhe da ocorrência | Membro 3 | Mostra dados, descrição, alunos envolvidos (com ligação ao histórico), testemunhas, intervenientes e medidas associadas |
-| — | Edição e eliminação de ocorrências com permissões por perfil | Membro 1 | Coordenador e Professor criam e editam; só o Coordenador elimina; confirmação antes de eliminar, com aviso das medidas associadas; Direção só consulta |
+| #16 | Lista de ocorrências com pesquisa e filtros por estado, gravidade e tipo | Membro 3 | Filtros combinam-se; mensagem clara quando não há resultados; ordenação da mais recente para a mais antiga |
+| #15 | Formulário de nova ocorrência com validação acessível | Membro 3 | Campos obrigatórios validados (assunto, tipo, gravidade, estado, data não futura, hora, local, descrição com mínimo 10 caracteres); resumo de erros focado com ligação a cada campo |
+| #15 | Seção «Alunos envolvidos»: associação de vários alunos à mesma ocorrência | Membro 4 | Seleção múltipla com filtro por turma e por nome; contador de alunos selecionados; exige pelo menos um aluno |
+| #16 | Página de detalhe da ocorrência | Membro 3 | Mostra dados, descrição, alunos envolvidos (com ligação ao histórico), testemunhas, intervenientes e medidas associadas |
+| #16 | Edição e eliminação de ocorrências com permissões por perfil | Membro 1 | Coordenador e Professor criam e editam; só o Coordenador elimina; confirmação antes de eliminar, com aviso das medidas associadas; Direção só consulta |
 | — | Mensagem de permissão negada em `#/ocorrencias/nova` para perfis sem autorização | Membro 1 | Direção não acede ao formulário e vê uma página «Sem permissão» com regresso ao painel |
 | — | Testes dos fluxos de ocorrências (criar, editar, filtrar, eliminar) e revisão de código | Todos | Verificações automáticas e manuais dos critérios de aceitação; Pull Requests revistos por outro membro |
 | — | Manual do utilizador (ocorrências) e registo da Sprint 3 | Membro 3 (coordenação); todos contribuem | Secção de ocorrências no README; ficheiro da sprint atualizado |

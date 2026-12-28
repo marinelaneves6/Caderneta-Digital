@@ -18,13 +18,13 @@ Itens escolhidos para o Sprint Backlog. Cada item corresponde a uma issue no Git
 
 | # | Item | Responsável | Critérios de aceitação (resumo) |
 | --- | --- | --- | --- |
-| — | Estrutura de dados de medidas e relação com ocorrências e alunos; operações de criar, atualizar, consultar e eliminar | Membro 4 | Medida guarda ocorrência, alunos abrangidos, tipo, estado, data, prazo, responsável, descrição e data de cumprimento; uma medida pode abranger vários alunos da ocorrência |
-| — | Registo de medida: ocorrência, alunos abrangidos, tipo, estado, data de aplicação, prazo, responsável e descrição | Membro 4 | Exige pelo menos um aluno, tipo e descrição (mínimo 5 caracteres); prazo igual ou posterior à data; modal acessível com resumo de erros focado |
-| — | Registo de medida a partir do detalhe da ocorrência, com a ocorrência e os alunos pré-selecionados | Membro 3 | O botão «Registar medida» abre o formulário com a ocorrência e os alunos já escolhidos; a nova medida aparece de imediato no detalhe |
-| — | Lista de medidas com pesquisa e filtros por estado e tipo | Membro 2 | Filtros combinam-se; colunas mostram tipo, alunos, ocorrência, data, prazo, estado e ações |
-| — | Acompanhamento das medidas: alteração rápida do estado na tabela e registo automático da data de cumprimento | Membro 2 | Mudar o estado para «Cumprida» regista a data de cumprimento e atualiza o indicador visual; filtros ativos são reaplicados |
+| #10 | Estrutura de dados de medidas e relação com ocorrências e alunos; operações de criar, atualizar, consultar e eliminar | Membro 4 | Medida guarda ocorrência, alunos abrangidos, tipo, estado, data, prazo, responsável, descrição e data de cumprimento; uma medida pode abranger vários alunos da ocorrência |
+| #10 | Registo de medida: ocorrência, alunos abrangidos, tipo, estado, data de aplicação, prazo, responsável e descrição | Membro 4 | Exige pelo menos um aluno, tipo e descrição (mínimo 5 caracteres); prazo igual ou posterior à data; modal acessível com resumo de erros focado |
+| #10 | Registo de medida a partir do detalhe da ocorrência, com a ocorrência e os alunos pré-selecionados | Membro 3 | O botão «Registar medida» abre o formulário com a ocorrência e os alunos já escolhidos; a nova medida aparece de imediato no detalhe |
+| #10 | Lista de medidas com pesquisa e filtros por estado e tipo | Membro 2 | Filtros combinam-se; colunas mostram tipo, alunos, ocorrência, data, prazo, estado e ações |
+| #13 | Acompanhamento das medidas: alteração rápida do estado na tabela e registo automático da data de cumprimento | Membro 2 | Mudar o estado para «Cumprida» regista a data de cumprimento e atualiza o indicador visual; filtros ativos são reaplicados |
 | — | Permissões: apenas o Coordenador de Turno regista, edita, altera o estado ou elimina medidas | Membro 1 | Professor e Direção não veem ações de gestão de medidas; Coordenador vê todas |
-| — | Histórico do aluno: seleção do aluno (agrupada por turma) e linha do tempo de ocorrências e medidas | Membro 4 | Mostra dados do aluno e do encarregado, contadores e linha do tempo em ordem cronológica inversa; ligação para cada ocorrência; seletor para trocar de aluno |
+| #11 | Histórico do aluno: seleção do aluno (agrupada por turma) e linha do tempo de ocorrências e medidas | Membro 4 | Mostra dados do aluno e do encarregado, contadores e linha do tempo em ordem cronológica inversa; ligação para cada ocorrência; seletor para trocar de aluno |
 | — | Testes dos fluxos de medidas e histórico e revisão de código | Todos | Verificações automáticas e manuais dos critérios de aceitação; Pull Requests revistos por outro membro |
 | — | Manual do utilizador (medidas e histórico) e registo da Sprint 4 | Membro 4 (coordenação); todos contribuem | Secções de medidas e histórico no README; ficheiro da sprint atualizado |
 
