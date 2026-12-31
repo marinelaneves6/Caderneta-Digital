@@ -471,7 +471,7 @@
           '<div><div class="meta-label">Data</div>' + UI.formatDateLong(oc.data) + '</div>' +
           '<div><div class="meta-label">Hora</div>' + esc(oc.hora) + '</div>' +
           '<div><div class="meta-label">Local</div>' + esc(oc.local) + '</div>' +
-          '<div><div class="meta-label">Registado por</div>' + esc(registadoPor) + '</div>' +
+          '<div><div class="meta-label">Registado por</div>' + esc(registadoPor) + '</div>' + '<div><div class="meta-label">Data de registo</div>' + (oc.criadoEm ? new Date(oc.criadoEm).toLocaleDateString('pt-PT') : '-') + '</div>' +
           '</div>' +
           '<hr class="divider">' +
           '<h2 class="section-title">Descrição dos acontecimentos</h2>' +
