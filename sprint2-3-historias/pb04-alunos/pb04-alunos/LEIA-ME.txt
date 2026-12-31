@@ -1,0 +1,5 @@
+PB04 - Alunos (adaptada a base do colega: Csv, Validacoes, Pagina, Menu)
+  src/Alunos.java        logica: registar, editar, pesquisar, alunos de uma turma, gravacao em dados/alunos.csv
+  src/PaginaAlunos.java  pagina de consola; aparece sozinha no menu
+  test/TestePB04.java    19 verificacoes
+Dependencias (ja em develop): Csv, Validacoes, Pagina, Menu, Main (base) e turmas (PB03: dados/turmas.csv).
