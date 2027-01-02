@@ -6,7 +6,7 @@
 | **Semanas simuladas** | 1 e 2 |
 | **Datas** | 24 a 27 de novembro de 2026 (4 dias reais) |
 | **Responsável pelo registo** | Membro 1 (Product Owner) |
-| **Etiqueta Git** | `sprint-1` (a criar no último commit da sprint) |
+| **Etiqueta Git** | `sprint-1` (criada no último commit da `main`, `f542ad4`) |
 
 ## Objetivo da Sprint
 
@@ -76,16 +76,20 @@ Itens escolhidos para o Sprint Backlog. Cada item corresponde a uma issue no Git
 
 ## Revisão da Sprint (Dia 4 — 27/11/2026)
 
-- **O que foi demonstrado (incremento):** _(a preencher)_
+- **O que foi demonstrado (incremento):** Implementação e validação das funcionalidades base de acesso, gestão de perfis e estruturação de turmas/turnos da Caderneta Digital. Histórias concluídas (100%):
+  - PB01 — autenticação de utilizadores e validação de palavras-passe com hash (`Autenticacao.java`, `Seguranca.java`, `Utilizador.java`, `TestePB01.java`);
+  - PB02 — gestão e atribuição de perfis de utilizador (`Perfis.java`, `TestePB02.java`);
+  - PB03 — criação de turmas, edição de turnos e validação de duplicados (`Escola.java`, `TestePB03.java`).
+  Nenhuma história ficou pendente; todos os testes unitários foram executados e aprovados antes dos respetivos merges.
 - **Demonstração ao coordenador de turno (cliente)** — vídeo ou imagens enviados por WhatsApp, ou apresentação na aula: _(a preencher)_
 - **Retorno recebido do cliente:** _(a preencher; se não houver retorno, o Product Owner representa o cliente e esse facto fica registado)_
 - **Alterações ao Product Backlog (novos itens, repriorizações):** _(a preencher)_
 
 ## Retrospectiva da Sprint (Dia 4 — 27/11/2026)
 
-- **O que correu bem:** _(a preencher)_
-- **O que pode melhorar:** _(a preencher)_
-- **Ações de melhoria (com responsável e prazo):** _(a preencher)_
+- **O que correu bem:** Separação organizada do código por branches (`feature/PB01-...`, `feature/PB02-...`, `feature/PB03-...`) e validação obrigatória com testes unitários antes de cada Pull Request; rastreabilidade clara entre issues, quadro Kanban (Iteration 1) e Pull Requests.
+- **O que pode melhorar:** Atualizar o estado dos cartões no quadro Kanban (In Progress / Done) no momento exato em que cada história começa ou termina, evitando atualizações retroativas; centralizar ou integrar as classes partilhadas numa estrutura única de projeto logo no início, evitando duplicar ficheiros auxiliares entre subpastas.
+- **Ações de melhoria (com responsável e prazo):** Ações registadas para a Sprint 2: (1) mover a issue no quadro Kanban antes de criar a branch `feature/...`; (2) realizar o registo diário (Daily) de forma contínua durante o desenvolvimento das histórias. _(responsável e prazo a confirmar pela equipa)_
 - **Revisão do «Desafio a vigiar»** (limite de trabalho em curso; ver `processo.md`, secção 6): _(a preencher)_
 - **Alterações ao `processo.md` acordadas na retrospetiva:** _(a preencher)_
 
@@ -94,8 +98,8 @@ Itens escolhidos para o Sprint Backlog. Cada item corresponde a uma issue no Git
 | Membro | Contribuição relevante (código, testes ou documentação) | Revisão de código de um colega (PR) |
 | --- | --- | --- |
 | Membro 1 | _(a preencher)_ | _(a preencher)_ |
-| Membro 2 | _(a preencher)_ | _(a preencher)_ |
-| Membro 3 | _(a preencher)_ | _(a preencher)_ |
+| Membro 2 | PB01, PB02 e PB03 — código e testes unitários (`Autenticacao.java`, `Seguranca.java`, `Utilizador.java`, `TestePB01.java`, `Perfis.java`, `TestePB02.java`, `Escola.java`, `TestePB03.java`) | _(a preencher)_ |
+| Membro 3 | Aplicação web responsiva e acessível (HTML, CSS e JavaScript), testes automáticos (`tests/frontend-smoke.js`), manual do utilizador e relatório de testes, `processo.md` e planos das sprints | _(a preencher)_ |
 | Membro 4 | _(a preencher)_ | _(a preencher)_ |
 
 ## Medidas de fluxo
@@ -115,4 +119,4 @@ Calculadas no fim da sprint a partir do quadro (ver `processo.md`, secção 8):
 - [ ] Pelos menos uma contribuição relevante por membro e uma revisão de código por membro
 - [ ] Versão funcional demonstrada na revisão
 - [ ] Medidas de fluxo calculadas e interpretadas
-- [ ] Último commit etiquetado: `git tag sprint-1 && git push --tags`
+- [x] Último commit etiquetado: `git tag sprint-1 && git push --tags`
