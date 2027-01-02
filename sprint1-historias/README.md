@@ -9,10 +9,11 @@ Protótipo em Java das histórias do projecto, com a **base comum** às históri
 | `base/src/Pagina.java` | Interface que cada página (módulo) implementa (`titulo()` e `abrir(Scanner)`). |
 | `base/src/Validacoes.java` | Validações comuns: texto obrigatório, opções, datas, horas, números, telefone e e-mail. |
 | `base/src/Csv.java` | Gravação em CSV por história, na pasta `dados/` (com aspas para vírgulas, aspas e mudanças de linha). |
+| `base/src/Utilizador.java`, `base/src/Seguranca.java` | Classes partilhadas: utilizador (registo) e cifra de palavras-passe («sal:hash»). |
 | `base/test/TesteBase.java` | Testes da base (validações, CSV e menu). |
 
 Histórias com página: `pb03/src/PaginaTurmas.java` (Turmas: lista, cria itens de base e turmas, edita e grava em CSV).
-As histórias PB02 e PB03 (`pb02/`, `pb03/`) mantêm as classes e testes da Sprint 1.
+As histórias PB01 (`pb01/`: `Autenticacao`), PB02 (`pb02/`: `Perfis`) e PB03 (`pb03/`) mantêm as classes e testes da Sprint 1; as classes comuns (`Utilizador`, `Seguranca`) ficam na base, para não haver cópias repetidas nas pastas das histórias.
 
 ## Como compilar e executar
 
