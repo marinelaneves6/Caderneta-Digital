@@ -57,11 +57,11 @@ Itens escolhidos para o Sprint Backlog. Cada item corresponde a uma issue no Git
 | Membro 3 | _(a registar no dia)_ | _(a registar no dia)_ | _(a registar no dia)_ |
 | Membro 4 | _(a registar no dia)_ | _(a registar no dia)_ | _(a registar no dia)_ |
 
-### Dia 3 — 04/12/2026
+### Dia 3 — 30/12/2026
 
 | Membro | O que fiz | O que vou fazer | Impedimentos |
 | --- | --- | --- | --- |
-| Membro 1 | _(a registar no dia)_ | _(a registar no dia)_ | _(a registar no dia)_ |
+| Membro 1 | Testei a PB05, PB07 e PB08 (#18, #22, #23), abri os PRs e revi o PR #32 | Acompanhar a revisão e o merge dos meus PRs | Falta o Java no meu PC para executar o código da PB04 |
 | Membro 2 | _(a registar no dia)_ | _(a registar no dia)_ | _(a registar no dia)_ |
 | Membro 3 | _(a registar no dia)_ | _(a registar no dia)_ | _(a registar no dia)_ |
 | Membro 4 | _(a registar no dia)_ | _(a registar no dia)_ | _(a registar no dia)_ |
@@ -94,7 +94,7 @@ Itens escolhidos para o Sprint Backlog. Cada item corresponde a uma issue no Git
 
 | Membro | Contribuição relevante (código, testes ou documentação) | Revisão de código de um colega (PR) |
 | --- | --- | --- |
-| Membro 1 | _(a preencher)_ | _(a preencher)_ |
+| Membro 1 | Testes e documentação da PB05, PB07 e PB08 (PR #33, #34, #35) | Revisão do PR #32 (PB04) |
 | Membro 2 | _(a preencher)_ | _(a preencher)_ |
 | Membro 3 | _(a preencher)_ | _(a preencher)_ |
 | Membro 4 | _(a preencher)_ | _(a preencher)_ |
