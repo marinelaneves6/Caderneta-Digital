@@ -2,6 +2,8 @@
 
 Protótipo em Java das histórias do projecto, com a **base comum** às histórias seguintes (issue #21 — «Base dos módulos»):
 
+> **Nota sobre o nome da pasta.** Apesar do nome, `sprint1-historias/` reúne o protótipo de consola de **todas** as histórias, de qualquer sprint: já inclui a base dos módulos (issue #21, Sprint 3) e as histórias PB01 a PB03. Cada história nova entra aqui como `pbNN/`, porque `compilar.sh` e `testar.sh` só compilam `*/src/*.java` e `*/test/*.java` dentro desta pasta. A sprint de cada história está no quadro (campo Iteration) e na etiqueta `sprint-N` da issue, não no nome da pasta.
+
 | Ficheiro | Função |
 | --- | --- |
 | `base/src/Main.java` | Ponto de entrada. Não precisa de alterações para acrescentar páginas. |
