@@ -28,7 +28,7 @@ das ocorrências escolares.
 - [processo.md](processo.md) — acordo de trabalho do grupo (resultados da Parte I do laboratório e regras do processo).
 - Documentação de apoio: [Requisitos](docs/requisitos.md) · [Casos de uso](docs/casos-de-uso.md) · [Modelo de dados](docs/modelo-de-dados.md)
 - Registo das sprints: [Sprint 1](sprints/sprint-1.md) · [Sprint 2](sprints/sprint-2.md) · [Sprint 3](sprints/sprint-3.md) · [Sprint 4](sprints/sprint-4.md) · [Sprint 5](sprints/sprint-5.md)
-- Quadro Kanban (GitHub Projects): _(link a adicionar quando o quadro for criado)_
+- Quadro Kanban (GitHub Projects): [Caderneta-Digital](https://github.com/users/marinelaneves6/projects/4) — colunas *Product Backlog*, *A fazer*, *Em curso*, *Em revisão* e *Concluído*; vistas «Sprint actual» e «Lista do produto»
 
 ## Como executar (frontend)
 
